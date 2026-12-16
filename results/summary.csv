@@ -1,0 +1,4 @@
+condition,complexes,rna_median,ligand_median,rna_top1,pocket_top1,ligand_top1,joint_top1,joint_any50,ligand_any50,generation_failures,selection_failures,generation_share_pct,conditional_top1_pct
+af3_single,67,6.597082,9.344579,8,6,5,3,5,11,56,6,90.322581,45.454545
+af3_msa,67,4.069373,7.751743,8,8,7,3,5,13,54,6,90.000000,53.846154
+boltz2_single,67,3.429817,6.512300,7,7,6,1,2,9,58,3,95.081967,66.666667

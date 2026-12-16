@@ -1,0 +1,4 @@
+condition,complexes,receptors,top1_successes,random_expected,difference_pp,ci_low_pp,ci_high_pp,high_plddt,high_plddt_failed
+af3_single,67,48,5,5.140000,-0.208955,-3.641045,3.424755,19,15
+af3_msa,67,48,7,5.640000,2.029851,-2.105263,6.491816,18,14
+boltz2_single,67,48,6,4.200000,2.686567,-0.101695,6.500132,36,31

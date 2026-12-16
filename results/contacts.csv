@@ -1,0 +1,7 @@
+condition,ligand_global_success,complexes,median_feature_recall_pct,all_residues_recovered,min_distance_below_2a
+af3_single,0,62,32.342084,13,36
+af3_single,1,5,78.378378,3,2
+af3_msa,0,60,30.411255,12,37
+af3_msa,1,7,77.083333,4,1
+boltz2_single,0,61,32.467532,15,42
+boltz2_single,1,6,81.111111,2,2

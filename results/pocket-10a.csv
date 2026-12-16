@@ -1,0 +1,4 @@
+condition,local_pocket_success,ligand_global_in_good_pocket,local_pocket_failure,ligand_global_in_bad_pocket,local_pose_failed_far,local_pose_failed_near,local_joint_success,ligand_local_top1,rna_and_local_pocket_any50,no_ligand_hit_in_matched
+af3_single,10,4,57,1,2,3,5,6,10,4
+af3_msa,14,6,53,1,5,4,5,6,11,5
+boltz2_single,16,5,51,1,9,2,5,9,10,8
